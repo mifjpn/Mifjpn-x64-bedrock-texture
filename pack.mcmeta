@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "description": "\u00A7fby Continuum Graphics\n\u00A77Early Access Build 61",
+       "pack_format": 15,
+	"min_format": [15, 0],
+        "max_format": [97, 1],
+        "supported_formats": [15, 97.1]
+    }
+}

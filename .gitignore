@@ -1,0 +1,17 @@
+# 元素材・展開データ除外
+assets/
+Fast Leaves/
+_extracted_*/
+*.zip
+*.jar
+
+# ビルド中間フォルダ・ログ除外
+_build_*/
+*.log
+*unfixed_files.txt
+__pycache__/
+
+# OSキャッシュ
+Thumbs.db
+Desktop.ini
+.DS_Store
